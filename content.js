@@ -1,6 +1,6 @@
 // Copyright 2026 Google LLC. SPDX-License-Identifier: Apache-2.0
 /* Site content — publications, news, experience, and links. */
-const ASSET_V = 9;
+const ASSET_V = 10;
 
 const PILLARS = {
   avatars:    { n: "01", label: "3D Avatars",  long: "3D Human Avatars & Digital Humans" },
@@ -21,6 +21,7 @@ const PEOPLE = {
   "Hossein Taghavi":      "https://www.linkedin.com/in/mhtaghavi",
   "Jiankang Deng":        "https://jiankangdeng.github.io/",
   "Joshua B. Tenenbaum":  "https://executive.mit.edu/faculty/joshua-tenenbaum-0036g00000ra8RsAAI.html",
+  "Lin Zhao":             "https://lin-zhao-resolve.github.io/",
   "Marcel Bühler":        "https://mcbuehler.ch/",
   "Mario Sznaier":        "https://coe.northeastern.edu/people/sznaier-mario/",
   "Mark Levoy":           "https://profiles.stanford.edu/marc-levoy",
@@ -42,6 +43,7 @@ const PEOPLE = {
   "Thabo Beeler":         "https://thabobeeler.com/",
   "Tim K. Marks":         "https://www.merl.com/people/tmarks",
   "Xiaoming Liu":         "https://cse.msu.edu/~liuxm/",
+  "Xinru Jiang":          "https://oshikaka.github.io/",
   "Yilun Du":             "https://yilundu.github.io/",
 };
 
@@ -60,6 +62,14 @@ const PEOPLE = {
     links: [["Paper", "https://arxiv.org/abs/..."], ["Project", "https://..."], ["Code", "https://github.com/..."]] },
 */
 const WORKS = [
+  { id: "ultraedit", year: 2026, date: 2026.95, pillar: "diffusion", short: "UltraEdit",
+    thumb: "figs/ultraedit_thumb.jpg", fig: "figs/ultraedit_full.png",
+    venue: "arXiv 2026",
+    title: "UltraEdit: Text-Guided Editing with Adaptive Coupling",
+    authors: "Xinru Jiang, Armand Comas, Lei Lu, Yizhou Zhao, Xi Xiao, Chenrui Ma, Xiaomeng Yang, Xiao Wang, Octavia Camps, Lin Zhao",
+    blurb: "Training-free, inversion-free flow editing across images, video, audio, and 3D using spatially adaptive source–target coupling and source anchoring.",
+    abstract: "Making substantial structural changes while preserving subject identity and surrounding content remains challenging in text-guided editing. We analyze this trade-off through two aspects of flow-based editing: the editing start time, and the source reference path with its associated target update. Through theoretical analysis and controlled experiments, we examine how these choices affect structural editing and source preservation, and how their effects differ across regions. These findings motivate UltraEdit, a training-free, inversion-free editor combining spatially adaptive coupling with source anchoring. Inside an attention-selected region, we initialize the source and target inputs as pure noise and use an SDE reference path with a matching posterior update. Outside, we start later and use fresh reference noise with Euler updates. On SPRITE, our benchmark of 491 mostly structural edits, UltraEdit achieves 78.0% edit success, compared with 50.1% for FlowEdit. It also achieves 53.05% video editing accuracy on FiVE-Bench, exceeding the results reported by the benchmark for other editors. Beyond images and video, we present that the same update rule enables audio, speech, and 3D editing without retraining.",
+    links: [["Paper", "https://arxiv.org/abs/2611.35262"], ["Project", "https://oshikaka.github.io/UltraEdit/"], ["Code", "https://github.com/Oshikaka/UltraEdit"], ["SPRITE Data", "https://huggingface.co/datasets/Oshikaka/SPRITE"]] },
   { id: "cojump", year: 2026, date: 2026.92, pillar: "diffusion", short: "CO₂Jump",
     thumb: "figs/cojump_thumb.gif", fig: "figs/cojump_full.jpg",
     venue: "NeurIPS 2026",
@@ -120,6 +130,7 @@ const WORKS = [
 
 /* "Now" feed — public Google XR & Syntec milestones + research updates. */
 const NEWS = [
+  ["Oct 2026", "<i>Google XR</i> and XREAL launched <a href=\"https://blog.google/products-and-platforms/platforms/android/xreal-aura/\" target=\"_blank\" rel=\"noopener\">XREAL Aura</a>, the first tethered Android XR glasses with Gemini."],
   ["Sep 2026", "<i><a href=\"https://coupled-jump.github.io\" target=\"_blank\" rel=\"noopener\">CO₂Jump</a></i> (Self-Correcting Coupled Markov Jump Processes) accepted to NeurIPS 2026."],
   ["Jul 2026", "Syntec open-sourced <i><a href=\"https://github.com/google/GNM\" target=\"_blank\" rel=\"noopener\">GNM Head</a></i>, a generative anthropometric 3D model of the human head (<a href=\"https://github.com/google/GNM\" target=\"_blank\" rel=\"noopener\">code</a>, <a href=\"https://arxiv.org/abs/2607.23687\" target=\"_blank\" rel=\"noopener\">paper</a>)."],
   ["May 2026", "<i>Google XR</i> unveiled <a href=\"https://blog.google/products-and-platforms/platforms/android/android-xr-io-2026/\" target=\"_blank\" rel=\"noopener\">Android XR AI glasses</a> with Gemini at Google I/O (with Samsung, Gentle Monster, and Warby Parker)."],
