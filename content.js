@@ -1,6 +1,6 @@
 // Copyright 2026 Google LLC. SPDX-License-Identifier: Apache-2.0
 /* Site content — publications, news, experience, and links. */
-const ASSET_V = 10;
+const ASSET_V = 11;
 
 const PILLARS = {
   avatars:    { n: "01", label: "3D Avatars",  long: "3D Human Avatars & Digital Humans" },
@@ -63,7 +63,7 @@ const PEOPLE = {
 */
 const WORKS = [
   { id: "ultraedit", year: 2026, date: 2026.95, pillar: "diffusion", short: "UltraEdit",
-    thumb: "figs/ultraedit_thumb.jpg", fig: "figs/ultraedit_full.png",
+    thumb: "figs/ultraedit_thumb.gif", fig: "figs/ultraedit_full.png",
     venue: "arXiv 2026",
     title: "UltraEdit: Text-Guided Editing with Adaptive Coupling",
     authors: "Xinru Jiang, Armand Comas, Lei Lu, Yizhou Zhao, Xi Xiao, Chenrui Ma, Xiaomeng Yang, Xiao Wang, Octavia Camps, Lin Zhao",
