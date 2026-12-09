@@ -1,6 +1,6 @@
 // Copyright 2026 Google LLC. SPDX-License-Identifier: Apache-2.0
 /* Site content — publications, news, experience, and links. */
-const ASSET_V = 11;
+const ASSET_V = 12;
 
 const PILLARS = {
   avatars:    { n: "01", label: "3D Avatars",  long: "3D Human Avatars & Digital Humans" },
